@@ -1,0 +1,1 @@
+Project can write to a server and can read from the server. The app lets the user then view these details on another component. The user can then choose to delete and edit what has been written to the server.
